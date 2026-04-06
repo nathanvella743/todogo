@@ -3,7 +3,7 @@ TodoGo
 CLI task manager written in Golang
 
 to install:
-```go install [github.com/nathanvella743/todogo@latest](https://github.com/nathanvella743/todogo@latest)```
+```go install github.com/nathanvella743/todogo@latest```
 
 usage:
 ```-add: add a new task
